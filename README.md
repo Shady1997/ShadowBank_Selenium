@@ -177,6 +177,8 @@ Verify it's running at http://localhost:8083
 - npx tailwindcss init -p
 - npm run dev
 
+Frontend will start at : http://localhost:5173/
+
 
 🌐 API Endpoints Overview
 Users
